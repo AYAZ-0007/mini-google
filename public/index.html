@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini Google 1998 - A faithful recreation of Google's iconic 1998 beta search engine.">
+  <title>Google! (1998 Beta Recreation)</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Accessibility skip link -->
+  <a href="#homeSearchInput" class="skip-link">Skip to search input</a>
+
+  <main class="home-container" role="main">
+    <!-- 1998 Retro Google Logo -->
+    <header>
+      <div class="retro-logo" aria-label="Google! 1998 Beta Logo">
+        <span class="logo-g1">G</span><span class="logo-o1">o</span><span class="logo-o2">o</span><span class="logo-g2">g</span><span class="logo-l">l</span><span class="logo-e">e</span><span class="logo-ex">!</span>
+        <span class="beta-tag">BETA</span>
+      </div>
+      <div class="home-tagline">Search the web using Google!</div>
+    </header>
+
+    <!-- Search Form Box -->
+    <section class="search-form-box" aria-labelledby="search-box-heading">
+      <h2 id="search-box-heading" class="visually-hidden" style="display:none;">Search Form</h2>
+      <form id="homeSearchForm" action="/results" method="GET" role="search">
+        <div class="search-input-wrapper">
+          <label for="homeSearchInput" style="display: none;">Search the web</label>
+          <input 
+            type="text" 
+            id="homeSearchInput" 
+            name="q" 
+            class="retro-input" 
+            size="40" 
+            maxlength="256"
+            autocomplete="off" 
+            autofocus 
+            required 
+            placeholder=""
+            aria-label="Search query"
+          >
+        </div>
+
+        <div>
+          <button type="submit" class="retro-btn" id="homeSearchBtn">Google Search</button>
+          <button type="button" class="retro-btn" id="homeLuckyBtn">I'm Feeling Lucky</button>
+        </div>
+
+        <div class="search-options-row">
+          <label for="resultsLimitSelect">Results per page: </label>
+          <select id="resultsLimitSelect" name="limit" aria-label="Results per page">
+            <option value="10" selected>10 results</option>
+            <option value="20">20 results</option>
+            <option value="30">30 results</option>
+          </select>
+        </div>
+      </form>
+    </section>
+
+    <!-- Recent Searches (localStorage) -->
+    <section id="recentHistoryContainer" class="history-section" aria-label="Recent search history">
+      <!-- Populated dynamically by HistoryManager -->
+    </section>
+
+    <!-- 1998 Classic Links & Special Searches -->
+    <nav aria-label="Special searches and info">
+      <table class="retro-links-table">
+        <tbody>
+          <tr>
+            <td>
+              <h4>Special Searches</h4>
+              <a href="/results?q=Stanford">Stanford Search</a><br>
+              <a href="/results?q=Linux">Linux Search</a><br>
+              <a href="/results?q=W3C+Web+Standards">Web Standards</a>
+            </td>
+            <td>
+              <h4>Historical Links</h4>
+              <a href="/results?q=CERN">Birthplace of the Web</a><br>
+              <a href="/results?q=Internet+Archive">Wayback Machine</a><br>
+              <a href="/results?q=Netscape+Navigator">Netscape Browser</a>
+            </td>
+            <td>
+              <h4>About Google!</h4>
+              <a href="/results?q=Larry+Page+Sergey+Brin">Google History</a><br>
+              <a href="/api/health" target="_blank">System Health</a><br>
+              <a href="/api/stats" target="_blank">Engine Stats API</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="retro-footer" role="contentinfo">
+    <div>Copyright &copy;1998 Google Inc.</div>
+    <div id="systemStatusPill" class="system-status-pill">Backend: Checking status...</div>
+  </footer>
+
+  <script src="/js/history.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
+

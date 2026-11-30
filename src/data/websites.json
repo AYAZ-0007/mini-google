@@ -1,0 +1,291 @@
+[
+  {
+    "id": 1,
+    "title": "Stanford University",
+    "url": "https://www.stanford.edu/",
+    "description": "Stanford University official home page. Located in Silicon Valley, California. Academic programs, research in computer science, digital libraries, and the birthplace of Google search engine by Larry Page and Sergey Brin.",
+    "keywords": ["stanford", "university", "education", "california", "computer science", "research", "larry page", "sergey brin", "silicon valley"],
+    "category": "Education",
+    "pageRankScore": 9.8
+  },
+  {
+    "id": 2,
+    "title": "Yahoo!",
+    "url": "https://www.yahoo.com/",
+    "description": "A Guide to the World Wide Web. Hierarchical directory of the web, web search engine, free webmail, yellow pages, news, sports, stock quotes, and chat rooms. Founded by Jerry Yang and David Filo.",
+    "keywords": ["yahoo", "directory", "search engine", "web portal", "email", "news", "chat", "guide", "stocks"],
+    "category": "Search & Directory",
+    "pageRankScore": 9.7
+  },
+  {
+    "id": 3,
+    "title": "AltaVista: The Search Engine on the Internet",
+    "url": "https://www.altavista.com/",
+    "description": "Digital Equipment Corporation (DEC) web search engine. Fast full-text web crawling technology with powerful Boolean queries and multilingual translation powered by Babel Fish.",
+    "keywords": ["altavista", "search engine", "dec", "crawler", "babel fish", "translation", "full text", "internet search"],
+    "category": "Search & Directory",
+    "pageRankScore": 9.2
+  },
+  {
+    "id": 4,
+    "title": "Netscape Communications Corporation",
+    "url": "https://home.netscape.com/",
+    "description": "Home of Netscape Navigator and Communicator web browser suite. Creators of JavaScript language and SSL security protocol for electronic commerce across the World Wide Web.",
+    "keywords": ["netscape", "navigator", "browser", "javascript", "ssl", "communicator", "web standards", "internet"],
+    "category": "Technology",
+    "pageRankScore": 9.5
+  },
+  {
+    "id": 5,
+    "title": "World Wide Web Consortium (W3C)",
+    "url": "https://www.w3.org/",
+    "description": "The World Wide Web Consortium develops interoperable technologies, specifications, guidelines, and standards including HTML, XML, CSS, and HTTP to lead the Web to its full potential. Founded by Tim Berners-Lee.",
+    "keywords": ["w3c", "html", "css", "xml", "http", "tim berners-lee", "web standards", "consortium", "specifications"],
+    "category": "Web Standards",
+    "pageRankScore": 9.9
+  },
+  {
+    "id": 6,
+    "title": "NASA - National Aeronautics and Space Administration",
+    "url": "https://www.nasa.gov/",
+    "description": "Official portal of NASA. Information on space shuttle missions, Mars Pathfinder rover images, Hubble Space Telescope photographs, aeronautics research, and human space exploration.",
+    "keywords": ["nasa", "space", "shuttle", "mars", "pathfinder", "hubble", "astronomy", "exploration", "science"],
+    "category": "Science & Space",
+    "pageRankScore": 9.4
+  },
+  {
+    "id": 7,
+    "title": "Apple Computer, Inc.",
+    "url": "https://www.apple.com/",
+    "description": "Think Different. Makers of the new iMac desktop computer, PowerBook laptops, Mac OS 8, and QuickTime digital multimedia software. Founded by Steve Jobs and Steve Wozniak.",
+    "keywords": ["apple", "mac", "imac", "steve jobs", "think different", "powerbook", "quicktime", "computer", "macintosh"],
+    "category": "Technology",
+    "pageRankScore": 9.3
+  },
+  {
+    "id": 8,
+    "title": "Microsoft Corporation",
+    "url": "https://www.microsoft.com/",
+    "description": "Where do you want to go today? Official site for Microsoft Windows 98, Internet Explorer 4.0, Microsoft Office 97, Visual Basic, DirectX, and developer documentation through MSDN.",
+    "keywords": ["microsoft", "windows 98", "internet explorer", "office", "bill gates", "software", "msdn", "windows"],
+    "category": "Technology",
+    "pageRankScore": 9.6
+  },
+  {
+    "id": 9,
+    "title": "The Internet Movie Database (IMDb)",
+    "url": "https://www.imdb.com/",
+    "description": "The ultimate movie database covering film reviews, actors, actresses, movie directors, plot summaries, trivia, and box office rankings across cinema history.",
+    "keywords": ["imdb", "movies", "films", "actors", "cinema", "directors", "reviews", "box office", "entertainment"],
+    "category": "Entertainment",
+    "pageRankScore": 9.0
+  },
+  {
+    "id": 10,
+    "title": "Amazon.com: Earth's Biggest Bookstore",
+    "url": "https://www.amazon.com/",
+    "description": "Online bookstore featuring over 2.5 million books, CDs, classical music, audiobooks, and gifts. Customer reviews, 1-Click shopping, and fast home delivery. Founded by Jeff Bezos.",
+    "keywords": ["amazon", "books", "bookstore", "shopping", "ecommerce", "music", "jeff bezos", "1-click", "online store"],
+    "category": "E-Commerce",
+    "pageRankScore": 9.4
+  },
+  {
+    "id": 11,
+    "title": "eBay - Your Personal Trading Community",
+    "url": "https://www.ebay.com/",
+    "description": "Formerly AuctionWeb. Person-to-person online auction platform to buy and sell collectibles, Beanie Babies, vintage computers, toys, coins, and antiques from across the world.",
+    "keywords": ["ebay", "auction", "trading", "auctionweb", "collectibles", "antiques", "bidding", "ecommerce"],
+    "category": "E-Commerce",
+    "pageRankScore": 8.9
+  },
+  {
+    "id": 12,
+    "title": "Slashdot: News for Nerds. Stuff that Matters.",
+    "url": "https://slashdot.org/",
+    "description": "Community news blog covering computer hardware, Linux, open source software, cryptography, copyright law, video games, and technology culture with active reader discussions.",
+    "keywords": ["slashdot", "news for nerds", "open source", "linux", "technology", "hardware", "software", "discussion", "geeks"],
+    "category": "News & Discussion",
+    "pageRankScore": 8.8
+  },
+  {
+    "id": 13,
+    "title": "Linux Online: The Linux Home Page",
+    "url": "https://www.linux.org/",
+    "description": "Everything about the free Unix-like operating system kernel created by Linus Torvalds. Linux distribution guides for Red Hat, Debian, and Slackware, documentation, and user groups.",
+    "keywords": ["linux", "operating system", "open source", "linus torvalds", "unix", "kernel", "red hat", "debian"],
+    "category": "Technology",
+    "pageRankScore": 9.1
+  },
+  {
+    "id": 14,
+    "title": "GeoCities: Free Home Pages and Web Communities",
+    "url": "https://www.geocities.com/",
+    "description": "Build your own free personal website in neighborhood communities such as SiliconValley (tech), Hollywood (entertainment), Heartland (family), and Tokyo (anime and gaming).",
+    "keywords": ["geocities", "free web hosting", "homepage", "neighborhoods", "html", "personal sites", "community"],
+    "category": "Web Hosting & Community",
+    "pageRankScore": 9.0
+  },
+  {
+    "id": 15,
+    "title": "Wired News: Digital Culture and Technology",
+    "url": "https://www.wired.com/",
+    "description": "Daily journalism reporting on digital culture, venture capital, internet startups, privacy, cyber-rights, MP3 audio developments, and the future of connected technology.",
+    "keywords": ["wired", "journalism", "digital culture", "technology news", "internet", "cyberpunk", "business"],
+    "category": "News & Media",
+    "pageRankScore": 8.7
+  },
+  {
+    "id": 16,
+    "title": "Internet Archive: Preserving Digital History",
+    "url": "https://www.archive.org/",
+    "description": "A digital library of Internet sites and other cultural artifacts in digital form. Providing access to researchers, historians, and the general public through web archiving and the Wayback Machine.",
+    "keywords": ["internet archive", "wayback machine", "digital library", "history", "web archive", "preservation", "brewster kahle"],
+    "category": "Education & Reference",
+    "pageRankScore": 9.3
+  },
+  {
+    "id": 17,
+    "title": "CERN - European Organization for Nuclear Research",
+    "url": "https://www.cern.ch/",
+    "description": "CERN is the European laboratory for particle physics in Geneva, Switzerland. Birthplace of the World Wide Web in 1989, invented by Tim Berners-Lee to share data among scientists.",
+    "keywords": ["cern", "physics", "particle physics", "geneva", "tim berners-lee", "world wide web", "accelerator", "science"],
+    "category": "Science & Space",
+    "pageRankScore": 9.5
+  },
+  {
+    "id": 18,
+    "title": "MIT Media Laboratory",
+    "url": "https://www.media.mit.edu/",
+    "description": "Massachusetts Institute of Technology research laboratory focusing on the intersection of computing, design, interactive multimedia, wearable computers, and human-computer interfaces.",
+    "keywords": ["mit", "media lab", "research", "technology", "artificial intelligence", "wearable computing", "design", "massachusetts"],
+    "category": "Education",
+    "pageRankScore": 9.2
+  },
+  {
+    "id": 19,
+    "title": "O'Reilly & Associates: Computer Books and Software",
+    "url": "https://www.oreilly.com/",
+    "description": "Publisher of essential technical books recognized by animal cover designs. Books on Perl programming, Unix system administration, Linux, Apache web server, and Python.",
+    "keywords": ["oreilly", "computer books", "perl", "unix", "programming", "python", "apache", "open source", "technical"],
+    "category": "Technology & Publishing",
+    "pageRankScore": 8.6
+  },
+  {
+    "id": 20,
+    "title": "CNN Interactive: World News and Headlines",
+    "url": "https://www.cnn.com/",
+    "description": "Cable News Network on the web. 24-hour global news coverage, breaking headlines, video clips, weather forecasts, financial market reports, and international politics.",
+    "keywords": ["cnn", "news", "breaking news", "world news", "politics", "weather", "business", "headlines", "multimedia"],
+    "category": "News & Media",
+    "pageRankScore": 9.2
+  },
+  {
+    "id": 21,
+    "title": "BBC News Online: World Edition",
+    "url": "https://news.bbc.co.uk/",
+    "description": "British Broadcasting Corporation online international news service. Impartial reporting from worldwide correspondents on UK news, international affairs, science, and entertainment.",
+    "keywords": ["bbc", "bbc news", "british broadcasting", "world news", "uk", "international news", "journalism"],
+    "category": "News & Media",
+    "pageRankScore": 9.4
+  },
+  {
+    "id": 22,
+    "title": "Craigslist: San Francisco Bay Area Community",
+    "url": "https://www.craigslist.org/",
+    "description": "Non-commercial San Francisco community bulletin board and classifieds: apartment rentals, jobs, items for sale, community events, and discussion forums founded by Craig Newmark.",
+    "keywords": ["craigslist", "classifieds", "jobs", "housing", "apartments", "san francisco", "craig newmark", "community"],
+    "category": "Classifieds & Community",
+    "pageRankScore": 8.5
+  },
+  {
+    "id": 23,
+    "title": "Lycos: Your Personal Internet Guide",
+    "url": "https://www.lycos.com/",
+    "description": "One of the earliest spider web search engines, founded at Carnegie Mellon University. Features web search, multimedia search, email, games, and web directory services.",
+    "keywords": ["lycos", "search engine", "carnegie mellon", "web crawler", "directory", "guide", "portal"],
+    "category": "Search & Directory",
+    "pageRankScore": 8.7
+  },
+  {
+    "id": 24,
+    "title": "Excite: Personalized Search and Channels",
+    "url": "https://www.excite.com/",
+    "description": "Internet portal and search engine featuring conceptual search technology. Personalize your home page with My Excite, stock tickers, weather, horoscopes, and news channels.",
+    "keywords": ["excite", "search engine", "portal", "my excite", "channels", "weather", "stock ticker", "web search"],
+    "category": "Search & Directory",
+    "pageRankScore": 8.6
+  },
+  {
+    "id": 25,
+    "title": "WebCrawler: The First Full-Text Search Engine",
+    "url": "https://www.webcrawler.com/",
+    "description": "Created at the University of Washington, WebCrawler is the historic first search engine to provide full-text search across entire web pages rather than just document headers.",
+    "keywords": ["webcrawler", "search engine", "full text search", "crawler", "university of washington", "internet search"],
+    "category": "Search & Directory",
+    "pageRankScore": 8.4
+  },
+  {
+    "id": 26,
+    "title": "Deja News: Usenet Discussion Search",
+    "url": "https://www.dejanews.com/",
+    "description": "Searchable archive of Usenet newsgroups. Find discussions, answers to technical questions, hobby groups, and community postings from thousands of newsgroups worldwide.",
+    "keywords": ["dejanews", "usenet", "newsgroups", "discussion", "archive", "technical forums", "alt", "comp"],
+    "category": "Community & Forums",
+    "pageRankScore": 8.3
+  },
+  {
+    "id": 27,
+    "title": "Sun Microsystems, Inc.",
+    "url": "https://www.sun.com/",
+    "description": "The Network is the Computer. Sun Microsystems is the creator of Java programming technology, SPARC processors, and Solaris operating system powering enterprise web servers.",
+    "keywords": ["sun microsystems", "java", "solaris", "sparc", "servers", "unix", "network computing", "enterprise"],
+    "category": "Technology",
+    "pageRankScore": 9.1
+  },
+  {
+    "id": 28,
+    "title": "IBM - International Business Machines",
+    "url": "https://www.ibm.com/",
+    "description": "Global computer technology pioneer. Builders of the Deep Blue chess supercomputer that defeated Garry Kasparov, ThinkPad notebook computers, OS/2 Warp, and AS/400 business systems.",
+    "keywords": ["ibm", "deep blue", "thinkpad", "mainframe", "supercomputer", "technology", "business", "hardware"],
+    "category": "Technology",
+    "pageRankScore": 9.3
+  },
+  {
+    "id": 29,
+    "title": "The Onion: America's Finest News Source",
+    "url": "https://www.theonion.com/",
+    "description": "Award-winning satirical news organization. Humor and parody articles covering politics, national affairs, culture, technology, and modern life.",
+    "keywords": ["the onion", "satire", "humor", "comedy", "parody", "news satire", "entertainment"],
+    "category": "Humor & Entertainment",
+    "pageRankScore": 8.1
+  },
+  {
+    "id": 30,
+    "title": "Hotmail: Free Web-Based Email",
+    "url": "https://www.hotmail.com/",
+    "description": "Pioneering free webmail service. Send and receive email from any computer with an Internet connection and a standard web browser. Founded by Sabeer Bhatia and Jack Smith.",
+    "keywords": ["hotmail", "free email", "webmail", "inbox", "messaging", "internet mail", "sabeer bhatia"],
+    "category": "Communications & Email",
+    "pageRankScore": 9.2
+  },
+  {
+    "id": 31,
+    "title": "RealNetworks: Streaming Audio and Video",
+    "url": "https://www.real.com/",
+    "description": "Download RealPlayer to experience streaming media over the Internet. Listen to live radio broadcasts, music clips, and watch video on standard 28.8k dialup modems.",
+    "keywords": ["realplayer", "realnetworks", "streaming", "audio", "video", "multimedia", "internet radio", "dialup"],
+    "category": "Multimedia",
+    "pageRankScore": 8.4
+  },
+  {
+    "id": 32,
+    "title": "MP3.com: Free Digital Music Downloads",
+    "url": "https://www.mp3.com/",
+    "description": "The premier destination for the digital music revolution. Discover independent bands, stream audio, and download thousands of legal, high-quality MP3 songs.",
+    "keywords": ["mp3", "mp3.com", "music", "audio", "digital music", "download songs", "independent artists", "sound"],
+    "category": "Music & Audio",
+    "pageRankScore": 8.5
+  }
+]
+

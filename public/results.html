@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mini Google 1998 Search Results">
+  <title>Google Search Results (1998)</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <!-- Accessibility skip link -->
+  <a href="#resultsContainer" class="skip-link">Skip to search results</a>
+
+  <!-- Header with mini retro logo & search form -->
+  <header class="results-header" role="banner">
+    <a href="/" class="results-header-logo" title="Back to Google! Beta Home">
+      <div class="retro-logo small" aria-label="Google! 1998 Logo">
+        <span class="logo-g1">G</span><span class="logo-o1">o</span><span class="logo-o2">o</span><span class="logo-g2">g</span><span class="logo-l">l</span><span class="logo-e">e</span><span class="logo-ex">!</span>
+      </div>
+    </a>
+
+    <form id="resultsSearchForm" class="results-header-form" action="/results" method="GET" role="search">
+      <label for="resultsSearchInput" style="display:none;">Search again</label>
+      <input 
+        type="text" 
+        id="resultsSearchInput" 
+        name="q" 
+        class="retro-input" 
+        maxlength="256"
+        autocomplete="off" 
+        required
+        aria-label="Search query"
+      >
+      <input type="hidden" name="limit" id="resultsLimitInput" value="10">
+      <button type="submit" class="retro-btn" id="resultsSearchBtn">Google Search</button>
+      <button type="button" class="retro-btn" id="resultsLuckyBtn">I'm Feeling Lucky</button>
+    </form>
+  </header>
+
+  <!-- Search Statistics Bar -->
+  <div id="statsBar" class="stats-bar" aria-live="polite">
+    Searching...
+  </div>
+
+  <!-- Search Results Main Content -->
+  <main class="results-container" id="resultsContainer" role="main" aria-label="Search Results">
+    <!-- Populated dynamically by app.js -->
+  </main>
+
+  <!-- 1998 "Gooooooogle" Pagination -->
+  <nav id="paginationContainer" class="pagination-container" aria-label="Search result pages">
+    <!-- Populated dynamically by app.js -->
+  </nav>
+
+  <!-- Bottom Search Form (Classic 1998 Layout) -->
+  <section class="bottom-search-wrapper" aria-label="Bottom search bar">
+    <form id="bottomSearchForm" action="/results" method="GET" role="search">
+      <label for="bottomSearchInput" style="display:none;">Search again</label>
+      <input 
+        type="text" 
+        id="bottomSearchInput" 
+        name="q" 
+        class="retro-input" 
+        size="35"
+        maxlength="256"
+        autocomplete="off" 
+        required
+        aria-label="Search query"
+      >
+      <input type="hidden" name="limit" id="bottomLimitInput" value="10">
+      <button type="submit" class="retro-btn">Google Search</button>
+      <button type="button" class="retro-btn" id="bottomLuckyBtn">I'm Feeling Lucky</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="retro-footer" role="contentinfo">
+    <div>Copyright &copy;1998 Google Inc.</div>
+    <div id="systemStatusPill" class="system-status-pill">Backend: Checking status...</div>
+  </footer>
+
+  <script src="/js/history.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

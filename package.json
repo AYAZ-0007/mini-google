@@ -1,0 +1,23 @@
+{
+  "name": "mini-google",
+  "version": "1.0.0",
+  "description": "Mini Google 1998 - Full-stack retro search engine recreation with vanilla JS, Express and custom ranking",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "google",
+    "1998",
+    "search-engine",
+    "pagerank",
+    "vanilla-js",
+    "express"
+  ],
+  "author": "Mini Google Engineering Team",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
